@@ -1,0 +1,11 @@
+﻿/vendor/
+/.env
+/uploads/*
+!/uploads/.gitkeep
+*.log
+/data/otp_log.txt
+/data/sms_log.txt
+/data/draft_requirements.json
+*.zip
+Thumbs.db
+Desktop.ini

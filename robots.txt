@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /wp-admin/
+Disallow: /cgi-bin/
+Sitemap: https://performdigimonetize.com/sitemap.xml 
